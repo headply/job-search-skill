@@ -30,6 +30,6 @@ The search is the same as with MCP, under other names:
 - Search results have no excerpt, pay or requirements. Fetch a job before judging it.
 - Search results may show an agency as `employer`. The job's own record is right: there `recruiter` is set and `employer` is null.
 - More results: repeat the same parameters with `cursor` until `next_cursor` is null. A page may hold fewer jobs than `limit` and still have a next one.
-- At most 4 job requests at once and 60 a minute; 120 searches a minute; 5,000 requests a day. After a 429 or 503, wait `retry_after` or the `Retry-After` header.
+- At most 4 job requests at once and 60 a minute; 120 searches a minute; 100 requests a day on a free account, each job of `get_jobs` counting as one, and 25 jobs on a page. After a 429 or 503, wait `retry_after` or the `Retry-After` header.
 
 Everything else: https://jobagg.mayowaogedengbe.com/docs

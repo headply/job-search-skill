@@ -3,7 +3,7 @@ name: job-search
 description: Finds real open jobs a person can actually get, checks each posting for hidden dealbreakers, compares a shortlist, then writes a tailored CV (resume) and cover letter as clean Word files. Use when someone wants to find a job, look for remote work open to their country, move abroad with visa sponsorship, check whether a job suits them, compare vacancies, or write, tailor or review a CV, resume or cover letter for a posting. Works with the Jobs index MCP server or its REST API.
 compatibility: Searching needs network access to jobagg.mayowaogedengbe.com with a free account. Making Word files needs Python 3.9 or later; without it, the CV is given as text.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Job search
